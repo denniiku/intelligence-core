@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <title>Physical Bio-Field Telemetry, Sensor QA & Yield-Lock Vision | *SC Intelligence-Core</title>
+  <meta name="description" content="How *SC Intelligence-Core powers CosmoSeed Inc. with low-cost sensor drift calibration, multi-year Field Memory, sisFarm Verify Yield-Lock computer vision, and RaaS robotics dispatch." />
+  <link rel="canonical" href="https://intelligence-core.sistarcompany.com/05_commerce-trade-engine/09_sisfarm-verify-field-ai/" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "TechArticle",
+    "headline": "Bio-Field Telemetry QA, Yield-Lock Vision & RaaS Dispatch Engine",
+    "url": "https://intelligence-core.sistarcompany.com/05_commerce-trade-engine/09_sisfarm-verify-field-ai/",
+    "description": "How *SC Intelligence-Core powers CosmoSeed Inc. with low-cost sensor drift calibration, multi-year Field Memory, sisFarm Verify Yield-Lock computer vision, and RaaS robotics dispatch.",
+    "about": {
+      "@type": "Organization",
+      "name": "CosmoSeed Inc.",
+      "url": "https://cosmoseed.sistarcompany.com/",
+      "description": "Dedicated Smart Farming Agent & AI Farming Intelligence company operating sisFarm the Agentic under *SC (SISTAR Company)."
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "*SC (SISTAR Company)",
+      "url": "https://sistarcompany.com/"
+    }
+  }
+  </script>
+  <script>
+    (function() {
+      var p = location.pathname.replace(/\\/g, "/");
+      var base = "/common_assets/";
+      if (location.protocol === "file:") {
+        var i = p.toLowerCase().indexOf("/sc_web/");
+        base = i !== -1 ? "file://" + p.substring(0, i + 8) + "common_assets/" : "../../common_assets/";
+      }
+      document.write('<link rel="stylesheet" href="' + base + 'common_new.css">');
+      document.write('<script src="' + base + 'nav_new.js" defer><\/script>');
+    })();
+  </script>
+  <style>
+    .csm-kicker {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.09em;
+      text-transform: uppercase;
+      color: #0f5132;
+      margin: 0 0 10px 0;
+    }
+    .csm-h1 {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: clamp(1.95rem, 3.5vw, 2.75rem);
+      font-weight: 700;
+      color: #0f172a;
+      line-height: 1.16;
+      letter-spacing: -0.025em;
+      margin: 0 0 14px 0;
+    }
+    .csm-lead {
+      font-family: 'Inter', sans-serif;
+      font-size: 1.03rem;
+      line-height: 1.72;
+      color: #1e293b;
+      margin: 0 0 20px 0;
+      max-width: 1100px;
+    }
+    .csm-disambig {
+      background: rgba(255, 255, 255, 0.72);
+      border: 1px solid rgba(22, 135, 101, 0.35);
+      border-left: 4px solid #168765;
+      border-radius: 10px;
+      padding: 12px 16px;
+      font-size: 0.88rem;
+      line-height: 1.58;
+      color: #1e293b;
+      margin: 0 0 22px 0;
+    }
+    .csm-kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 16px;
+      margin: 24px 0 34px 0;
+    }
+    .csm-kpi-card {
+      background: rgba(255, 255, 255, 0.72);
+      backdrop-filter: blur(8px);
+      border: 1px solid rgba(15, 23, 42, 0.12);
+      border-top: 3px solid #168765;
+      border-radius: 12px;
+      padding: 18px 20px;
+    }
+    .csm-kpi-val {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 1.78rem;
+      font-weight: 700;
+      color: #0f172a;
+      line-height: 1.12;
+      margin-bottom: 6px;
+    }
+    .csm-kpi-lbl {
+      font-size: 0.86rem;
+      font-weight: 600;
+      color: #334155;
+      line-height: 1.45;
+    }
+    .csm-photo-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 16px;
+      margin: 18px 0 30px 0;
+    }
+    .csm-photo-card {
+      margin: 0;
+      background: rgba(255, 255, 255, 0.82);
+      border: 1px solid rgba(15, 23, 42, 0.12);
+      border-radius: 12px;
+      overflow: hidden;
+    }
+    .csm-photo-frame {
+      width: 100%;
+      height: 195px;
+      overflow: hidden;
+      background: #0f172a;
+    }
+    .csm-photo-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    .csm-photo-cap {
+      padding: 10px 14px;
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: #334155;
+    }
+    .csm-sec {
+      margin: 40px 0 0 0;
+      padding: 32px 0 0 0;
+      border-top: 1px solid rgba(15, 23, 42, 0.13);
+    }
+    .csm-h2 {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: clamp(1.38rem, 2.25vw, 1.78rem);
+      font-weight: 700;
+      color: #0f172a;
+      margin: 0 0 12px 0;
+      letter-spacing: -0.02em;
+    }
+    .csm-p {
+      font-size: 0.98rem;
+      line-height: 1.7;
+      color: #334155;
+      margin: 0 0 18px 0;
+    }
+    .csm-svg-wrap {
+      background: #0f172a;
+      border-radius: 14px;
+      padding: 14px;
+      margin: 18px 0 26px 0;
+      box-shadow: 0 10px 28px rgba(15, 23, 42, 0.12);
+    }
+    .csm-svg-wrap svg {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+    .csm-table-wrap {
+      width: 100%;
+      overflow-x: auto;
+      background: rgba(255, 255, 255, 0.84);
+      border: 1px solid rgba(15, 23, 42, 0.15);
+      border-radius: 12px;
+      margin: 18px 0 26px 0;
+    }
+    .csm-table {
+      width: 100%;
+      border-collapse: collapse;
+      text-align: left;
+      font-size: 0.89rem;
+    }
+    .csm-table th {
+      background: #0f172a;
+      color: #f8fafc;
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 0.80rem;
+      font-weight: 700;
+      padding: 12px 15px;
+      white-space: nowrap;
+    }
+    .csm-table td {
+      padding: 12px 15px;
+      border-bottom: 1px solid rgba(15, 23, 42, 0.1);
+      color: #1e293b;
+      line-height: 1.56;
+      vertical-align: top;
+    }
+    .csm-table tr:last-child td { border-bottom: none; }
+    .csm-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+      margin-top: 16px;
+    }
+    .csm-stack-box {
+      background: rgba(255, 255, 255, 0.78);
+      border: 1px solid rgba(15, 23, 42, 0.13);
+      border-left: 5px solid #168765;
+      border-radius: 12px;
+      padding: 19px 22px;
+    }
+    .csm-stack-box h3 {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 1.14rem;
+      font-weight: 700;
+      color: #0f172a;
+      margin: 0 0 7px 0;
+    }
+    .csm-stack-box p {
+      font-size: 0.96rem;
+      line-height: 1.66;
+      color: #334155;
+      margin: 0;
+    }
+    .csm-bottom-cta {
+      margin-top: 38px;
+      background: linear-gradient(135deg, #0f172a 0%, #1e293b 55%, #064e3b 100%);
+      color: #ffffff;
+      border-radius: 16px;
+      padding: 26px 28px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 18px;
+    }
+    .csm-bottom-btns {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+  </style>
+</head>
+<body class="sc-nav-open">
+  <main class="sc-monograph">
+    <div class="sc-top-bar" style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;">
+      <p class="sc-route">intelligence-core - commerce trade engine - sisfarm verify field ai</p>
+      <div class="sc-action-btns">
+        <!-- SC_LIVE_JUMP_BTN_START --><a class="sc-btn-live-jump" href="https://cosmoseed.sistarcompany.com/technology.html" target="_blank" rel="noopener noreferrer">Official Site: cosmoseed.sistarcompany.com/technology.html &#8599;</a><!-- SC_LIVE_JUMP_BTN_END -->
+      </div>
+    </div>
+
+    <header>
+      <div class="csm-kicker">INTELLIGENCE-CORE PHYSICAL AI • FIELD TELEMETRY, VISION & ROBOTICS</div>
+      <h1 class="csm-h1">Bio-Field Telemetry QA, Yield-Lock Vision &amp; RaaS Dispatch Engine</h1>
+      <p class="csm-lead">Extending <strong>*SC Intelligence-Core</strong> from digital trade ledgers into living biological environments, this module powers <strong>CosmoSeed Inc.</strong> (<span class="notranslate">cosmoseed.sistarcompany.com</span>) through software-defined sensor drift correction, multi-season <strong>Field Memory</strong>, <strong>sisFarm Verify</strong> mass-locked computer vision, and hardware-agnostic <strong>Task JSON</strong> robotics control.</p>
+      <div class="csm-disambig"><strong>Entity Distinction Note:</strong> <span class="notranslate"><strong>CosmoSeed Inc.</strong> (cosmoseed.sistarcompany.com)</span> is a dedicated smart-farming agent &amp; AI farming intelligence corporation under <span class="notranslate">*SC — SISTAR Company</span>, distinct from the universal <span class="notranslate"><strong>Cosmo Seed&trade;</strong></span> business-model generation framework of the <span class="notranslate">Qubit Algorithm&trade;</span>.</div>
+    </header>
+
+    <!-- SC_LIVE_JUMP_BANNER_START -->
+    <aside class="sc-live-jump-banner" aria-label="Official CosmoSeed Inc. Live Portal">
+      <div class="sc-ljb-copy">
+        <span class="sc-ljb-badge">LIVE TECH WHITE PAPER • COSMOSEED INC.</span>
+        <p class="sc-ljb-text">Inspect the live 5-agent state bus, sensor Data QA pipeline, and Overnight Data Factory (22:00–06:30) schedule on cosmoseed.sistarcompany.com/technology.html.</p>
+      </div>
+      <a class="sc-ljb-cta" href="https://cosmoseed.sistarcompany.com/technology.html" target="_blank" rel="noopener noreferrer">Visit cosmoseed.sistarcompany.com/technology.html &#8599;</a>
+    </aside>
+    <!-- SC_LIVE_JUMP_BANNER_END -->
+
+    <section aria-label="Key Operational Indicators">
+      <div class="csm-kpi-grid">
+        <div class="csm-kpi-card">
+          <div class="csm-kpi-val sc-kpi-val notranslate">22:00–06:30</div>
+          <div class="csm-kpi-lbl">Overnight Data Factory Sensor Denoising & Morning Action Briefs</div>
+        </div>
+        <div class="csm-kpi-card">
+          <div class="csm-kpi-val sc-kpi-val notranslate">Drift QA</div>
+          <div class="csm-kpi-lbl">Software Cross-Calibration Upgrading Low-Cost Commodity Sensors</div>
+        </div>
+        <div class="csm-kpi-card">
+          <div class="csm-kpi-val sc-kpi-val notranslate">Yield-Lock</div>
+          <div class="csm-kpi-lbl">Vision + Weigh-Scale Cryptographic Cap on Origin QR Issuance</div>
+        </div>
+        <div class="csm-kpi-card">
+          <div class="csm-kpi-val sc-kpi-val notranslate">Task JSON</div>
+          <div class="csm-kpi-lbl">Vendor-Neutral REST/MQTT Dispatch for Third-Party Farm Robots</div>
+        </div>
+      </div>
+    </section>
+
+    <div class="csm-photo-grid">
+        <figure class="csm-photo-card">
+          <div class="csm-photo-frame"><img src="./storage/cs_photo_01.jpg" alt="Low-Cost Universal Sensor Cross-Calibration QA" loading="lazy"></div>
+          <figcaption class="csm-photo-cap">Low-Cost Universal Sensor Cross-Calibration QA</figcaption>
+        </figure>
+        <figure class="csm-photo-card">
+          <div class="csm-photo-frame"><img src="./storage/cs_photo_02.jpg" alt="Computer-Vision Continuity & Yield-Lock Engine" loading="lazy"></div>
+          <figcaption class="csm-photo-cap">Computer-Vision Continuity & Yield-Lock Engine</figcaption>
+        </figure>
+        <figure class="csm-photo-card">
+          <div class="csm-photo-frame"><img src="./storage/cs_photo_03.jpg" alt="Standardized RaaS Task JSON Dispatch" loading="lazy"></div>
+          <figcaption class="csm-photo-cap">Standardized RaaS Task JSON Dispatch</figcaption>
+        </figure>
+      </div>
+
+    <section class="csm-sec">
+      <div class="csm-kicker">01 &bull; SOFTWARE MOAT OVER EXPENSIVE PROPRIETARY HARDWARE</div>
+      <h2 class="csm-h2">Turning Affordable Commodity Sensors & Cameras into Precision Physical AI</h2>
+      <p class="csm-p">Traditional smart farms fail economically when they require $50,000+ proprietary sensor suites. Intelligence-Core ingests affordable off-the-shelf environmental, dissolved-oxygen, and IP-camera streams, applying statistical neighbor cross-checking and historical Field Memory RAG to isolate sensor drift before dispatching physical actuators.</p>
+
+      <div class="csm-svg-wrap" role="img" aria-label="INTELLIGENCE-CORE BIO-FIELD PIPELINE // RAW SENSOR QA -> EXO-BRAIN FIELD MEMORY -> YIELD-LOCK & RAAS JSON">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 275" class="notranslate" translate="no">
+          <rect width="1160" height="275" rx="10" fill="#0f172a"/>
+          <text x="32" y="34" fill="#4ade80" font-family="Space Grotesk, monospace" font-size="12" font-weight="700">INTELLIGENCE-CORE BIO-FIELD PIPELINE // RAW SENSOR QA -> EXO-BRAIN FIELD MEMORY -> YIELD-LOCK & RAAS JSON</text>
+          <line x1="32" y1="46" x2="1128" y2="46" stroke="#1e293b" stroke-width="1.5"/>
+
+          <rect x="32" y="64" width="332" height="186" rx="8" fill="#1e293b" stroke="#38bdf8" stroke-width="1.5"/>
+          <text x="50" y="92" fill="#7dd3fc" font-family="monospace" font-size="11" font-weight="700">INGEST // DATA QA ENGINE</text>
+          <text x="50" y="116" fill="#ffffff" font-family="sans-serif" font-size="15" font-weight="700">Sensor Drift & Vision Cleanse</text>
+          <text x="50" y="142" fill="#cbd5e1" font-family="sans-serif" font-size="12">&bull; Outlier Rejection & Cross-Node QA</text>
+          <text x="50" y="164" fill="#cbd5e1" font-family="sans-serif" font-size="12">&bull; 22:00–06:30 Batch Denoising</text>
+          <text x="50" y="186" fill="#cbd5e1" font-family="sans-serif" font-size="12">&bull; CCTV Frame Continuity Hashing</text>
+          <text x="50" y="226" fill="#38bdf8" font-family="monospace" font-size="11" font-weight="700">LOW-CAPEX HARDWARE READY</text>
+
+          <line x1="364" y1="157" x2="410" y2="157" stroke="#10b981" stroke-width="2.5"/>
+          <polygon points="410,150 424,157 410,164" fill="#10b981"/>
+
+          <rect x="424" y="64" width="320" height="186" rx="8" fill="#062825" stroke="#10b981" stroke-width="1.8"/>
+          <text x="442" y="92" fill="#6ee7b7" font-family="monospace" font-size="11" font-weight="700">GROUND // EXO-BRAIN RAG</text>
+          <text x="442" y="116" fill="#ffffff" font-family="sans-serif" font-size="15" font-weight="700">Multi-Year Field Memory</text>
+          <text x="442" y="142" fill="#d1fae5" font-family="sans-serif" font-size="12">&bull; Crop & Aqua Biological Guardrails</text>
+          <text x="442" y="164" fill="#d1fae5" font-family="sans-serif" font-size="12">&bull; Seasonal Prescription-to-Yield Logs</text>
+          <text x="442" y="186" fill="#d1fae5" font-family="sans-serif" font-size="12">&bull; Mass-Balance Milling Conversion</text>
+          <text x="442" y="226" fill="#4ade80" font-family="monospace" font-size="11" font-weight="700">HALLUCINATION-GUARDED LIMITS</text>
+
+          <line x1="744" y1="157" x2="790" y2="157" stroke="#f59e0b" stroke-width="2.5"/>
+          <polygon points="790,150 804,157 790,164" fill="#f59e0b"/>
+
+          <rect x="804" y="64" width="324" height="186" rx="8" fill="#1e293b" stroke="#f59e0b" stroke-width="1.5"/>
+          <text x="822" y="92" fill="#fcd34d" font-family="monospace" font-size="11" font-weight="700">ACTUATE // PHYSICAL API</text>
+          <text x="822" y="116" fill="#ffffff" font-family="sans-serif" font-size="15" font-weight="700">Task JSON & Yield-Lock QR</text>
+          <text x="822" y="142" fill="#cbd5e1" font-family="sans-serif" font-size="12">&bull; Vendor-Neutral RaaS Robot Payloads</text>
+          <text x="822" y="164" fill="#cbd5e1" font-family="sans-serif" font-size="12">&bull; Hard-Capped Origin QR Token Mint</text>
+          <text x="822" y="186" fill="#cbd5e1" font-family="sans-serif" font-size="12">&bull; Qubit ERP Settlement Webhook</text>
+          <text x="822" y="226" fill="#fcd34d" font-family="monospace" font-size="11" font-weight="700">CLOSED-LOOP PHYSICAL EXECUTION</text>
+        </svg>
+      </div>
+    </section>
+
+    <section class="csm-sec">
+      <div class="csm-kicker">02 &bull; CORE ALGORITHMIC SUB-SYSTEMS</div>
+      <h2 class="csm-h2">Technical Specifications Deployed in CosmoSeed Inc.</h2>
+      <p class="csm-p">Four production modules connect *SC's central AI vault directly to greenhouses, aquaculture tanks, and rural processing mills:</p>
+
+      <div class="csm-table-wrap">
+        <table class="csm-table">
+          <thead>
+            <tr>
+              <th>Engine Module</th><th>Input Telemetry</th><th>Processing & Guardrail Logic</th><th>Downstream Execution Target</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>1. sisFarm Sense Data QA</strong></td><td>RS-485 / LoRa / Wi-Fi soil, DO, pH, EC, temp & RH nodes</td><td>Rolling median + neighbor correlation flags fouled or drifting probes</td><td>Prevents erroneous dosing and alerts maintenance via mobile brief</td>
+            </tr>
+            <tr>
+              <td><strong>2. Multi-Season Field Memory</strong></td><td>Time-series climate logs, interventions & harvest grades</td><td>Vector/structured RAG indexes micro-parcel response curves year-over-year</td><td>Compounds prescription accuracy each growing season</td>
+            </tr>
+            <tr>
+              <td><strong>3. sisFarm Verify Vision</strong></td><td>RTSP IP-camera streams + digital scale serial output</td><td>Matches continuous batch occupancy with raw-to-finished mass bounds</td><td>Locks maximum QR label count to physical harvest yield</td>
+            </tr>
+            <tr>
+              <td><strong>4. Universal RaaS Dispatcher</strong></td><td>Approved Action Plan JSON from multi-agent state bus</td><td>Translates agronomic targets into bounded actuator/robot task payloads</td><td>Drives partner irrigation, feeding, dosing & harvesting robots</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="csm-sec">
+      <div class="csm-kicker">03 &bull; OVERNIGHT DATA FACTORY INTEGRATION</div>
+      <h2 class="csm-h2">Synchronized Nocturnal Compute (22:00 – 06:30 KST)</h2>
+      <div class="csm-stack">
+        <article class="csm-stack-box">
+          <h3>01. Nocturnal Telemetry Cleansing & Yield Simulation</h3>
+          <p>Between 22:00 and 04:00, Intelligence-Core cleanses 24-hour sensor noise, recalculates growth degree-days and dissolved-oxygen trends, and simulates harvest timing against scarlet.ai wholesale demand.</p>
+        </article>
+        <article class="csm-stack-box">
+          <h3>02. 06:30 Grower & Buyer Action Brief Delivery</h3>
+          <p>Before sunrise field work begins, growers receive concise Copilot action cards (with estimated input cost and expected yield impact) while B2B buyers receive updated harvest readiness forecasts.</p>
+        </article>
+      </div>
+
+      <div class="csm-bottom-cta">
+        <div style="flex:1 1 420px;">
+          <div style="font-family:'Space Grotesk',sans-serif;font-size:0.76rem;font-weight:700;letter-spacing:0.08em;color:#4ade80;text-transform:uppercase;margin-bottom:6px;">OFFICIAL STANDALONE PORTAL &bull; COSMOSEED INC.</div>
+          <div style="font-family:'Space Grotesk',sans-serif;font-size:1.32rem;font-weight:700;margin-bottom:6px;">Read Full Engineering Specs on CosmoSeed Technology Portal</div>
+          <div style="font-size:0.92rem;color:#cbd5e1;line-height:1.55;">Explore full EN/KR technical architecture, live multi-agent workflows, and B2B/IR partnership tracks on <strong class="notranslate">cosmoseed.sistarcompany.com</strong>.</div>
+        </div>
+        <div class="csm-bottom-btns">
+          <a class="sc-ljb-cta" href="https://cosmoseed.sistarcompany.com/technology.html" target="_blank" rel="noopener noreferrer">Open cosmoseed.sistarcompany.com/technology.html &#8599;</a>
+          <a class="sc-btn-live-jump" href="https://cosmoseed.sistarcompany.com/" target="_blank" rel="noopener noreferrer">CosmoSeed Inc. Home &#8599;</a>
+        </div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
