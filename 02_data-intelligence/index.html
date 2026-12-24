@@ -3,569 +3,369 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
-  <title>*sc | intelligence-core — Data Intelligence — 24/7 Unmanned Global Market Sensing & Data Factory</title>
-  <meta name="description" content="Official Institutional Monograph of Domain 03 (intelligence-core): The Proprietary AI Asset Vault of *SC (SISTAR Company) housing *SC AI Centers Int'l, Overnight Data Factory (10 PM - 8 AM), Company RAG, Qubit ERP, Agent Builder, and Exo-Brain that power scarlet-ai and qubit-biz." />
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "TechArticle",
-    "headline": "*SC | Intelligence-Core ??The Proprietary AI Asset Vault, Overnight Data Factory & Cognitive Engine Room",
-    "description": "Comprehensive architectural specification of Domain 03 (intelligence-core): 13 Core AI Sub-Domains, 24/7 Unmanned Overnight Data Factory, Dual-Engine Zero-Hallucination RAG, 8-Team Qubit ERP, Agent Builder (SISTAR AB), and Exo-Brain Physical AI powering scarlet-ai and qubit-biz.",
-    "author": {
-      "@type": "Person",
-      "name": "DennyKu (*SC)"
-    },
-    "publisher": {
-      "@type": "Organization",
-      "name": "*SC - SISTAR COMPANY",
-      "alternateName": "Signal Star Universe",
-      "url": "https://sistarcompany.com"
-    },
-    "mainEntityOfPage": {
-      "@type": "WebPage",
-      "@id": "https://intelligence-core.sistarcompany.com/"
-    }
-  }
-  </script>
-  <style>
-    html, body {
-      background: linear-gradient(to right, #f0acf7, #acf7f0, #f7f0ac);
-      margin: 0;
-      padding: 0;
-      color: #0f172a;
-      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
-      -webkit-font-smoothing: antialiased;
-    }
-    body.sc-nav-open { padding-left: 236px; }
-    body.sc-nav-folded { padding-left: 64px; }
-    @media (max-width: 768px) {
-      body.sc-nav-open, body.sc-nav-folded { padding-left: 0 !important; }
-    }
-
-    .sc-monograph {
-      box-sizing: border-box;
-      width: 100%;
-      max-width: min(1380px, 95%);
-      margin: 0 auto;
-      padding: clamp(36px, 5vh, 68px) clamp(24px, 5vw, 76px) 120px;
-    }
-    .sc-top-bar {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      flex-wrap: wrap;
-      gap: 16px;
-      padding-bottom: 20px;
-      margin-bottom: 36px;
-      border-bottom: 1.5px solid rgba(15, 23, 42, 0.15);
-    }
-    .sc-route {
-      font-family: 'Space Grotesk', sans-serif;
-      font-size: 0.9rem;
-      font-weight: 600;
-      color: #475569;
-      margin: 0;
-      letter-spacing: 0.03em;
-      text-transform: lowercase;
-    }
-    .sc-chapter-meta {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      flex-wrap: wrap;
-      gap: 10px;
-      padding-bottom: 14px;
-      margin-bottom: 22px;
-      border-bottom: 2px solid #0f172a;
-    }
-    .sc-chapter-num {
-      font-family: 'Space Grotesk', sans-serif;
-      font-size: 0.84rem;
-      font-weight: 700;
-      letter-spacing: 0.1em;
-      text-transform: uppercase;
-      color: #0f5132;
-    }
-    .sc-chapter-tag {
-      font-family: 'Space Grotesk', sans-serif;
-      font-size: 0.8rem;
-      font-weight: 600;
-      color: #64748b;
-      letter-spacing: 0.06em;
-      text-transform: uppercase;
-    }
-    .sc-doc-h1 {
-      font-family: 'Space Grotesk', sans-serif;
-      font-size: clamp(2.1rem, 3.6vw, 3.05rem);
-      font-weight: 700;
-      color: #0f172a;
-      line-height: 1.12;
-      letter-spacing: -0.03em;
-      margin: 0 0 20px 0;
-    }
-    .sc-chapter-h2 {
-      font-family: 'Space Grotesk', sans-serif;
-      font-size: clamp(1.55rem, 2.4vw, 2.05rem);
-      font-weight: 700;
-      color: #0f172a;
-      line-height: 1.22;
-      letter-spacing: -0.025em;
-      margin: 0 0 18px 0;
-    }
-    .sc-sub-h3 {
-      font-family: 'Space Grotesk', sans-serif;
-      font-size: 1.2rem;
-      font-weight: 700;
-      color: #0f172a;
-      margin: 0 0 10px 0;
-      line-height: 1.35;
-    }
-    .sc-lead {
-      font-family: 'Inter', sans-serif;
-      font-size: 1.08rem;
-      font-weight: 500;
-      color: #1e293b;
-      line-height: 1.82;
-      margin: 0 0 24px 0;
-    }
-    .sc-p {
-      font-family: 'Inter', sans-serif;
-      font-size: 0.99rem;
-      color: #334155;
-      line-height: 1.82;
-      margin: 0 0 16px 0;
-    }
-
-    /* === EXECUTIVE DARK HERO & METRICS === */
-    .sc-exec-hero {
-      background: linear-gradient(135deg, #090d16 0%, #0f172a 55%, #064e3b 100%);
-      color: #ffffff;
-      border-radius: 16px;
-      padding: clamp(28px, 3.8vw, 44px);
-      margin: 22px 0 32px 0;
-      border: 1px solid rgba(74, 222, 128, 0.3);
-    }
-    .sc-exec-hero h3 {
-      font-family: 'Space Grotesk', sans-serif;
-      font-size: clamp(1.4rem, 2.2vw, 1.85rem);
-      font-weight: 700;
-      color: #ffffff;
-      margin: 0 0 14px 0;
-      line-height: 1.3;
-    }
-    .sc-exec-hero p {
-      font-size: 1.02rem;
-      color: #e2e8f0;
-      line-height: 1.78;
-      margin: 0 0 24px 0;
-    }
-    .sc-kpi-strip {
-      display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: 16px;
-      padding-top: 20px;
-      border-top: 1px solid rgba(255, 255, 255, 0.16);
-    }
-    @media (max-width: 900px) {
-      .sc-kpi-strip { grid-template-columns: repeat(2, 1fr); }
-    }
-    .sc-kpi-cell {
-      background: rgba(255, 255, 255, 0.06);
-      border: 1px solid rgba(255, 255, 255, 0.14);
-      border-radius: 10px;
-      padding: 14px 16px;
-    }
-    .sc-kpi-val {
-      font-family: 'Space Grotesk', sans-serif;
-      font-size: 1.42rem;
-      font-weight: 700;
-      color: #4ade80;
-      margin-bottom: 4px;
-    }
-    .sc-kpi-desc {
-      font-size: 0.85rem;
-      color: #cbd5e1;
-      line-height: 1.45;
-    }
-
-    /* === EDITORIAL GRIDS & PANELS === */
-    .sc-grid-2 {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 28px;
-      margin: 24px 0;
-    }
-    .sc-grid-3 {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 24px;
-      margin: 24px 0;
-    }
-    @media (max-width: 860px) {
-      .sc-grid-2, .sc-grid-3 { grid-template-columns: 1fr; }
-    }
-    .sc-panel {
-      background: #ffffff;
-      border: 1px solid #cbd5e1;
-      border-top: 4px solid #0f172a;
-      border-radius: 12px;
-      padding: 24px 26px;
-      box-shadow: 0 4px 14px rgba(15, 23, 42, 0.04);
-    }
-    .sc-panel.emerald { border-top-color: #0f5132; background: #f8fafc; }
-    .sc-panel.blue { border-top-color: #1d4ed8; }
-    .sc-panel.purple { border-top-color: #6d28d9; }
-    .sc-panel-kicker {
-      font-family: 'Space Grotesk', sans-serif;
-      font-size: 0.78rem;
-      font-weight: 700;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-      color: #0f5132;
-      margin-bottom: 8px;
-    }
-    .sc-panel.blue .sc-panel-kicker { color: #1d4ed8; }
-    .sc-panel.purple .sc-panel-kicker { color: #6d28d9; }
-
-    /* === FORMULA & ARCHITECTURE BLOCKS === */
-    .sc-math-box {
-      background: #0f172a;
-      color: #f8fafc;
-      border-radius: 12px;
-      padding: 22px 26px;
-      margin: 16px 0;
-      border-left: 4px solid #10b981;
-    }
-    .sc-math-code {
-      font-family: 'Space Grotesk', monospace;
-      font-size: 1.04rem;
-      font-weight: 700;
-      color: #38bdf8;
-      background: rgba(255, 255, 255, 0.07);
-      padding: 7px 12px;
-      border-radius: 6px;
-      display: inline-block;
-      margin: 8px 0 12px 0;
-    }
-
-    /* === TABLES === */
-    .sc-table {
-      width: 100%;
-      border-collapse: collapse;
-      margin: 24px 0;
-      background: #ffffff;
-      border-radius: 10px;
-      overflow: hidden;
-      border: 1px solid #cbd5e1;
-    }
-    .sc-table th {
-      background: #0f172a;
-      color: #ffffff;
-      font-family: 'Space Grotesk', sans-serif;
-      font-size: 0.86rem;
-      font-weight: 700;
-      text-align: left;
-      padding: 14px 18px;
-      letter-spacing: 0.03em;
-    }
-    .sc-table td {
-      padding: 15px 18px;
-      border-bottom: 1px solid #e2e8f0;
-      font-size: 0.94rem;
-      color: #1e293b;
-      line-height: 1.65;
-      vertical-align: top;
-    }
-    .sc-table tr:last-child td { border-bottom: none; }
-    .sc-table tr:nth-child(even) td { background: #f8fafc; }
-
-    /* === CALLOUTS & DOSSIER HEADERS === */
-    .sc-callout {
-      background: #f0fdf4;
-      border-left: 5px solid #0f5132;
-      border-radius: 0 12px 12px 0;
-      padding: 22px 26px;
-      margin: 24px 0;
-    }
-    .sc-callout-title {
-      font-family: 'Space Grotesk', sans-serif;
-      font-size: 1.05rem;
-      font-weight: 700;
-      color: #064e3b;
-      margin-bottom: 8px;
-    }
-    .sc-dossier-card {
-      background: #ffffff;
-      border: 1px solid #cbd5e1;
-      border-radius: 14px;
-      padding: 28px 32px;
-      margin-bottom: 32px;
-      box-shadow: 0 8px 24px rgba(15, 23, 42, 0.04);
-    }
-    .sc-dossier-top {
-      display: flex;
-      align-items: baseline;
-      justify-content: space-between;
-      flex-wrap: wrap;
-      gap: 12px;
-      padding-bottom: 14px;
-      margin-bottom: 18px;
-      border-bottom: 1.5px solid #e2e8f0;
-    }
-    .sc-dossier-id {
-      font-family: 'Space Grotesk', sans-serif;
-      font-size: 0.82rem;
-      font-weight: 700;
-      background: #0f172a;
-      color: #4ade80;
-      padding: 5px 12px;
-      border-radius: 6px;
-      letter-spacing: 0.06em;
-    }
-    .sc-dossier-domain {
-      font-family: 'Space Grotesk', sans-serif;
-      font-size: 0.84rem;
-      font-weight: 600;
-      color: #0f5132;
-    }
-    .sc-dossier-metrics {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 14px;
-      background: #f8fafc;
-      border: 1px solid #e2e8f0;
-      border-radius: 10px;
-      padding: 14px 18px;
-      margin-top: 18px;
-    }
-    @media (max-width: 760px) {
-      .sc-dossier-metrics { grid-template-columns: 1fr; }
-    }
-
-    .sc-svg-frame {
-      width: 100%;
-      margin: 28px 0;
-      padding: 24px;
-      box-sizing: border-box;
-      border-top: 3px solid #0f172a;
-      border-bottom: 1px solid #cbd5e1;
-      border-left: 1px solid #e2e8f0;
-      border-right: 1px solid #e2e8f0;
-      background: #f8fafc;
-      border-radius: 12px;
-      box-shadow: 0 8px 24px rgba(15, 23, 42, 0.05);
-    }
-    .sc-svg-frame svg {
-      width: 100%;
-      height: auto;
-      display: block;
-    }
-    .sc-svg-caption {
-      font-family: 'Space Grotesk', sans-serif;
-      font-size: 0.84rem;
-      font-weight: 600;
-      color: #475569;
-      margin-top: 12px;
-      letter-spacing: 0.02em;
-    }
-
-    /* === MULTI-PAGE A4 PRINT ENGINE (10+ PAGES GUARANTEED) === */
-    @page {
-      size: A4 portrait;
-      margin: 15mm 14mm;
-    }
-    @media print {
-      html, body {
-        background: #ffffff !important;
-        color: #0f172a !important;
-        -webkit-print-color-adjust: exact !important;
-        print-color-adjust: exact !important;
-      }
-      #sc-left-nav, .sc-nav-toggle, .sc-top-bar {
-        display: none !important;
-      }
-      body.sc-nav-open, body.sc-nav-folded, body {
-        padding-left: 0 !important;
-      }
-      .sc-monograph {
-        max-width: 100% !important;
-        width: 100% !important;
-        padding: 0 !important;
-      }
-      .sc-chapter:last-of-type {
-        page-break-after: auto !important;
-        break-after: auto !important;
-      }
-      .sc-page-break {
-        page-break-before: always !important;
-        break-before: page !important;
-      }
-      .sc-exec-hero, .sc-math-box {
-        background: #f8fafc !important;
-        color: #0f172a !important;
-        border: 1.5px solid #94a3b8 !important;
-      }
-      .sc-exec-hero h3, .sc-exec-hero p, .sc-kpi-val, .sc-kpi-desc, .sc-math-code {
-        color: #0f172a !important;
-      }
-      .sc-panel, .sc-dossier-card, .sc-callout, .sc-table tr {
-        break-inside: avoid !important;
-        page-break-inside: avoid !important;
-      }
-    }
-  </style>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <title>Data Intelligence | 24/7 Unmanned Global Market Sensing & Overnight Data Factory — *SC</title>
+  <meta name="description" content="Data Intelligence (SENSE Pillar of *SC Intelligence-Core): running autonomously from 22:00 to 08:00 via Overnight Data Factory, Playwright/Apify Browser Works, and AI Centers to harvest global COGS, SKUs, HS tariffs, and field sensor QA." />
+  <link rel="canonical" href="https://intelligence-core.sistarcompany.com/02_data-intelligence/" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"Data Intelligence — 24/7 Unmanned Global Market Sensing & Overnight Data Factory","url":"https://intelligence-core.sistarcompany.com/02_data-intelligence/","isPartOf":{"@type":"WebSite","name":"*SC Intelligence-Core","url":"https://intelligence-core.sistarcompany.com/"}}</script>
   <script>
     (function() {
       var p = location.pathname.replace(/\\/g, "/");
       var base = "/common_assets/";
       if (location.protocol === "file:") {
         var i = p.toLowerCase().indexOf("/sc_web/");
-        base = i !== -1 ? "file://" + p.substring(0, i + 8) + "common_assets/" : "../common_assets/";
+        base = i !== -1 ? "file://" + p.substring(0, i + 8) + "common_assets/" : "../../common_assets/";
       }
-      document.write("<link rel=\"stylesheet\" href=\"" + base + "common_new.css?v=2.3\">");
-      document.write("<script src=\"" + base + "nav_new.js?v=2.3\" defer><\/script><script src=\"" + base + "sc_translator.js?v=5.0\" defer><\/script>");
+      document.write('<link rel="stylesheet" href="' + base + 'common_new.css">');
+      document.write('<script src="' + base + 'nav_new.js" defer><\/script>');
     })();
   </script>
+  <style>
+    .s10-top-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 18px;
+    }
+    .s10-top-bar .sc-route { margin-bottom: 0 !important; }
+    .s10-eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 0.76rem;
+      font-weight: 700;
+      letter-spacing: 0.09em;
+      text-transform: uppercase;
+      color: #0f766e;
+      background: rgba(22, 135, 101, 0.08);
+      border: 1px solid rgba(22, 135, 101, 0.22);
+      padding: 6px 13px;
+      border-radius: 999px;
+      margin-bottom: 18px;
+    }
+    .s10-h1 {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: clamp(2.08rem, 3.6vw, 3.04rem);
+      font-weight: 700;
+      color: #0f172a;
+      line-height: 1.16 !important;
+      letter-spacing: -0.03em;
+      margin: 0 0 18px 0 !important;
+    }
+    .s10-accent { color: #0f766e; }
+    .s10-lead {
+      font-size: 1.04rem;
+      line-height: 1.82 !important;
+      color: #334155;
+      max-width: 80ch;
+      margin: 0 0 24px 0 !important;
+    }
+    .s10-sec {
+      margin-top: 68px !important;
+      padding-top: 52px !important;
+      border-top: 1px solid #e2e8f0;
+    }
+    .s10-kicker {
+      display: block;
+      font-family: 'Space Grotesk', monospace;
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.09em;
+      text-transform: uppercase;
+      color: #168765;
+      margin-bottom: 10px;
+    }
+    .s10-h2 {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: clamp(1.5rem, 2.4vw, 2.04rem);
+      font-weight: 700;
+      color: #0f172a;
+      line-height: 1.25 !important;
+      letter-spacing: -0.022em;
+      margin: 0 0 16px 0 !important;
+    }
+    .s10-btn-primary {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 11px 20px;
+      background: #0f172a;
+      color: #ffffff !important;
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 0.88rem;
+      font-weight: 700;
+      border-radius: 10px;
+      border: none;
+      cursor: pointer;
+      text-decoration: none !important;
+      transition: background 0.18s ease, transform 0.18s ease;
+    }
+    .s10-btn-primary:hover { background: #168765; transform: translateY(-1px); }
+    .s10-btn-outline {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 10px 18px;
+      background: #ffffff;
+      color: #0f172a !important;
+      border: 1px solid #cbd5e1;
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 0.88rem;
+      font-weight: 600;
+      border-radius: 10px;
+      text-decoration: none !important;
+      transition: border-color 0.18s ease, color 0.18s ease;
+    }
+    .s10-btn-outline:hover { border-color: #168765; color: #0f766e !important; }
+
+    .s10-card-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      gap: 20px;
+      margin: 26px 0;
+    }
+    .s10-nav-card {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 12px;
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-top: 4px solid #168765;
+      border-radius: 14px;
+      padding: 24px 26px;
+      text-decoration: none !important;
+      box-shadow: 0 6px 22px rgba(15, 23, 42, 0.035);
+      transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
+    }
+    .s10-nav-card:nth-child(even) { border-top-color: #0f172a; }
+    .s10-nav-card:hover {
+      transform: translateY(-2px);
+      border-color: #168765;
+      box-shadow: 0 12px 28px rgba(15, 23, 42, 0.07);
+    }
+    .s10-bridge-callout {
+      margin-top: 32px;
+      padding: 22px 26px;
+      background: #f0fdf4;
+      border: 1px solid #86efac;
+      border-left: 5px solid #168765;
+      border-radius: 13px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+  </style>
 </head>
 <body class="sc-nav-open">
   <main class="sc-monograph">
-    <div class="sc-top-bar">
+    <div class="s10-top-bar">
       <p class="sc-route">intelligence-core - data intelligence</p>
-      <div class="sc-action-btns">
-        <a class="sc-btn-pdf" href="../index.html">&larr; Back to Intelligence-Core</a>
-        
-        <a class="sc-btn-pdf" href="../03_exo-brain-rag/index.html">Pillar 02: Exo-Brain &amp; RAG &rarr;</a>
-        <button class="sc-btn-pdf" onclick="window.print()">Print / Save PDF</button>
+      <div style="display:flex;flex-wrap:wrap;gap:10px;">
+        <a href="../03_exo-brain-rag/index.html" class="s10-btn-primary">Next: Exo-Brain &amp; RAG &rarr;</a>
       </div>
     </div>
 
-    <!-- ======================================================================
-         SECTION 1. CORE DEFINITION & STRATEGIC RATIONALE
-         ====================================================================== -->
-    <article class="sc-chapter">
-      <div class="sc-chapter-meta">
-        <span class="sc-chapter-num">PILLAR 01 &bull; SENSE &amp; MARKET RADAR</span>
-        <span class="sc-chapter-tag">PILLAR 01 / 05</span>
-      </div>
-      <h1 class="sc-chapter-h2" style="font-size:clamp(1.85rem, 3.1vw, 2.55rem); margin-bottom:12px;">Data Intelligence &mdash; 24/7 Unmanned Global Market Sensing &amp; Data Factory</h1>
-      <p class="sc-lead" style="margin-bottom:18px;"><strong>While human competitors sleep, *SC&rsquo;s autonomous scrapers and telemetry hubs harvest global wholesale prices, competitor SKUs, tariff shifts, and regulatory signals across 8 countries.</strong></p>
-
-      <div class="sc-grid-2">
-        <div class="sc-panel">
-          <div class="sc-panel-kicker">01 &bull; WHAT IT IS (CORE DEFINITION)</div>
-          <h3 class="sc-sub-h3" style="margin-top:0;">Core Identity &amp; Architectural Role</h3>
-          <p class="sc-p" style="margin-bottom:0;">Data Intelligence is the sensory nervous system of the *SC Intelligence-Core. In global trade and cross-border commerce, delayed or inaccurate market data leads to dead inventory and margin erosion. Data Intelligence eliminates human manual research by operating an unmanned, 24/7 digital radar that continuously captures, cleanses, and structures real-time commercial signals from global B2B wholesale hubs, regional e-commerce marketplaces, and government customs/regulatory databases.</p>
-        </div>
-
-        <div class="sc-panel emerald">
-          <div class="sc-panel-kicker">02 &bull; WHY THIS CATEGORY EXISTS (STRATEGIC RATIONALE)</div>
-          <h3 class="sc-sub-h3" style="margin-top:0;">Strategic Rationale &amp; Structural Problem Solved</h3>
-          <p class="sc-p" style="margin-bottom:0;">Traditional trading companies rely on fragmented spreadsheets, expensive third-party market reports, and slow manual price checks&mdash;creating a fatal time lag (&Delta;t &gt; 0) between market opportunity and execution. We established Data Intelligence as the first pillar of Intelligence-Core to ensure every business decision in the Signal Star Universe begins with verified, real-time ground truth rather than guesswork. By automating market sensing at near-zero marginal cost, *SC identifies profitable arbitrage, sourcing gaps, and regulatory hurdles overnight before the business day even begins.</p>
-        </div>
-      </div>
-    </article>
-
-    <!-- ======================================================================
-         SECTION 2. PARADIGM SHIFT COMPARISON MATRIX & EXECUTION PIPELINE
-         ====================================================================== -->
-    <article class="sc-chapter">
-      <div class="sc-chapter-meta">
-        <span class="sc-chapter-num">03 &bull; PARADIGM SHIFT &amp; END-TO-END EXECUTION PROTOCOL</span>
-        <span class="sc-chapter-tag">ARCHITECTURAL SUPERIORITY</span>
-      </div>
-      <h2 class="sc-chapter-h2">Structural Comparison: Legacy Manual Market Research vs. *SC Autonomous Data Intelligence</h2>
-
-      <table class="sc-table">
-        <thead>
-          <tr>
-            <th style="width:22%;">Operational Dimension</th>
-            <th style="width:38%;">Legacy Enterprise / Traditional Approach</th>
-            <th style="width:40%;">*SC Intelligence-Core Autonomous Architecture</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td><strong>Data Acquisition Cadence</strong></td>
-            <td>Periodic manual checks (weekly/monthly) via static Excel sheets and outdated syndicated reports.</td>
-            <td><strong>Continuous 24/7 unmanned harvesting with dedicated overnight deep-scraping windows (22:00 to 08:00).</strong></td>
-          </tr>          <tr>
-            <td><strong>Coverage &amp; Granularity</strong></td>
-            <td>Limited to a handful of known suppliers and single-country retail price samples.</td>
-            <td><strong>Simultaneous multi-country tracking of factory unit costs (1688/Alibaba), regional marketplace SKUs (Shopee/Tokopedia), HS-Codes, and RA portals across 8 hubs.</strong></td>
-          </tr>          <tr>
-            <td><strong>Marginal Cost of Research</strong></td>
-            <td>High fixed payroll for sourcing analysts, market researchers, and external data subscriptions.</td>
-            <td><strong>Near-zero marginal cost via headless browser automation and self-healing telemetry pipelines.</strong></td>
-          </tr>          <tr>
-            <td><strong>Decision Latency (&Delta;t)</strong></td>
-            <td>Weeks of lag between market price/tariff shifts and internal pricing adjustments.</td>
-            <td><strong>Zero-latency morning synchronization (&Delta;t &rarr; 0): cleansed signals are ready for executive &amp; algorithmic action by 08:00 AM.</strong></td>
-          </tr>
-        </tbody>
-      </table>
-
-      <div class="sc-math-box" style="margin-top:22px;">
-        <div class="sc-math-label">OVERNIGHT AUTONOMOUS SENSING PROTOCOL (22:00 TO 08:00 CLOSED-LOOP PIPELINE)</div>
-        <div class="sc-math-code">[22:00 PM — Trigger & Target Dispatch]
-  │  Autonomous scheduler activates multi-region headless browser fleets across 8 global market corridors
-  ▼
-[23:30 PM — Multi-Source Signal Harvesting]
-  │  Concurrent extraction of factory MOQ/tier pricing, marketplace SKU velocity, review sentiment & FX spreads
-  ▼
-[02:00 AM — Regulatory & Customs Delta Scan]
-  │  Automated polling of customs tariff schedules (HS-Codes) and health/quarantine licensing portals (FDA/BPOM/MAFF)
-  ▼
-[04:30 AM — Entity Resolution, Deduplication & Anomaly Filtering]
-  │  Currency normalization, unit-weight standardization, outlier pruning, and schema validation
-  ▼
-[07:30 AM — Vector Indexing & Morning Readiness]
-     Structured ground-truth telemetry committed to *SC repositories prior to 08:00 AM executive operations</div>
-      </div>
-    </article>
-
-    <!-- ======================================================================
-         SECTION 3. CORE ENGINEERING MECHANISMS & OPERATIONAL GOVERNANCE
-         ====================================================================== -->
-    <article class="sc-chapter">
-      <div class="sc-chapter-meta">
-        <span class="sc-chapter-num">04 &bull; CORE ENGINEERING MECHANISMS &amp; GOVERNANCE INVARIANTS</span>
-        <span class="sc-chapter-tag">ZERO-OVERHEAD ENGINE SPECIFICATION</span>
-      </div>
-      <h2 class="sc-chapter-h2">Core Engineering Mechanics &amp; Operational Invariants</h2>
-
-      <div class="sc-grid-2">
-        <div class="sc-panel">
-          <div class="sc-panel-kicker">MECHANISM 01 &bull; MULTI-SPECTRUM SIGNAL TAXONOMY</div>
-          <h3 class="sc-sub-h3" style="margin-top:0;">Four Core Signal Streams Captured Every Night</h3>
-          <p class="sc-p" style="margin-bottom:0;"><strong>&bull; Upstream Supply &amp; Factory Cost Signals:</strong> Real-time tracking of raw material spot prices, OEM/ODM sachet and packaging unit costs, minimum order quantity (MOQ) shifts, and supplier production lead times.<br/><strong>&bull; Downstream Demand &amp; Marketplace Signals:</strong> Granular monitoring of competitor SKU pricing, promotional discount depth, customer review pain points, and category search velocity across regional platforms.<br/><strong>&bull; Cross-Border Tariff &amp; FX Signals:</strong> Continuous calculation of landed cost variables including bilateral FTA tariff rates, HS-Code reclassifications, freight surcharges, and real-time currency spreads.<br/><strong>&bull; Regulatory &amp; Licensing Signals (RA):</strong> Early detection of ingredient restrictions, labeling mandates, and import permit updates across 8 jurisdictions.</p>
-        </div>
-
-        <div class="sc-panel emerald">
-          <div class="sc-panel-kicker">MECHANISM 02 &bull; SELF-HEALING HEADLESS TELEMETRY &amp; DATA HYGIENE</div>
-          <h3 class="sc-sub-h3" style="margin-top:0;">Resilient Extraction &amp; Deterministic Schema Normalization</h3>
-          <p class="sc-p" style="margin-bottom:0;"><strong>&bull; Anti-Fragile Browser Orchestration:</strong> Web portals frequently change DOM layouts, require multi-step authentication, or present localized pagination. Data Intelligence utilizes resilient headless automation capable of navigating dynamic rendering and multi-language interfaces without human intervention.<br/><strong>&bull; Deterministic Cleansing &amp; Unit Standardization:</strong> Raw scraped numbers are commercially useless without context. Every ingested record undergoes automated unit conversion (e.g., normalizing bulk kg quotes vs. per-sachet landed costs in KRW, IDR, VND, and USD), confidence scoring, and timestamp verification before entering the corporate knowledge core.</p>
+    <!-- HERO SPLIT -->
+    <header class="sc-editorial-split" style="margin-top:8px;">
+      <div>
+        <div class="s10-eyebrow notranslate" translate="no">PILLAR 01 &bull; SENSE &amp; GLOBAL MARKET RADAR (22:00 – 08:00)</div>
+        <h1 class="s10-h1">
+          Data Intelligence<br>
+          <span class="s10-accent">24/7 Unmanned Global Market Sensing &amp; Overnight Data Factory.</span>
+        </h1>
+        <p class="s10-lead">
+          <strong>Data Intelligence</strong> is the sensory nervous system of <strong>*SC Intelligence-Core</strong>. In cross-border trade and multi-country healthcare distribution, delayed or fragmentary market research leads directly to dead inventory and margin erosion. While human teams sleep from <strong>10:00 PM to 8:00 AM</strong>, our headless browser fleets and telemetry hubs harvest wholesale factory unit costs, regional e-commerce SKU rankings, 10-digit customs tariff updates, and physical field sensor streams across 8 countries.
+        </p>
+        <div style="display:flex;flex-wrap:wrap;gap:12px;">
+          <a href="#tier3-modules" class="s10-btn-primary">Explore 3 Sub-Engines &darr;</a>
+          <a href="../index.html" class="s10-btn-outline">&larr; Intelligence-Core Overview</a>
         </div>
       </div>
 
-      <div class="sc-panel" style="margin-top:20px; background:rgba(255,255,255,0.88); border:1px solid rgba(39,55,77,0.24);">
-        <div class="sc-panel-kicker" style="color:#0F172A; font-weight:700;">05 &bull; ARCHITECTURAL GOVERNANCE &amp; NON-NEGOTIABLE INVARIANTS</div>
-        <h3 class="sc-sub-h3" style="margin-top:4px;">Operational Governance, Data Integrity &amp; Zero-Noise Invariants</h3>
-        <p class="sc-p" style="margin-bottom:0;">Data Intelligence enforces strict data hygiene rules at the ingestion boundary: <strong>(1) Source Provenance Locking</strong> (every price point and regulatory rule retains its exact origin URL and capture timestamp), <strong>(2) Outlier Quarantine</strong> (abnormal price spikes or corrupted scrapes are automatically isolated so they never distort downstream pricing algorithms), and <strong>(3) Zero Manual Re-Entry</strong> (all validated signals flow programmatically into *SC&rsquo;s cognitive and commercial engines in standardized JSON/vector formats).</p>
+      <figure class="sc-photo-card">
+        <div class="sc-photo-frame wide">
+          <img src="./storage/st10-gen-03-crawler-mini-nodes.jpg" alt="Four Compact Anodized-Aluminum Crawler Server Nodes Beside Monitor Showing Commodity Price Tables at Dawn" />
+        </div>
+        <figcaption class="sc-photo-figcap">
+          <strong>Dawn Data-Engineering Cluster:</strong> Unattended Playwright/Apify headless nodes completing nocturnal wholesale COGS and shipping-schedule extraction before 08:00 AM.
+        </figcaption>
+      </figure>
+    </header>
+
+    <!-- INFOGRAPHIC 01 (notranslate): NOCTURNAL SENSING BENTO TELEMETRY -->
+    <section class="sc-infographic notranslate" translate="no" aria-label="Data Intelligence Nocturnal Sensing Metrics">
+      <div class="sc-info-header">
+        <div>
+          <div class="sc-info-eyebrow">INFOGRAPHIC 01 // NOCTURNAL SENSORY RADAR SPECIFICATION</div>
+          <h2 class="sc-info-title">Four Live Commercial &amp; Physical Streams Harvested Every Night</h2>
+        </div>
+        <span style="font-family:'Space Grotesk',monospace;font-size:0.74rem;color:#168765;font-weight:700;">FEEDS EXO-BRAIN &amp; DYNAMIC PRICING</span>
       </div>
-    </article>
-  
-    <!-- SC_COSMOSEED_DATA_PROOF_START -->
-    <aside style="padding:20px 24px;margin:32px 0 10px 0;background:rgba(255,255,255,0.80);border:1.5px solid rgba(22,135,101,0.38);border-left:5px solid #168765;border-radius:12px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:16px;">
-      <div style="flex:1 1 420px;">
-        <div style="font-family:'Space Grotesk',sans-serif;font-size:0.74rem;font-weight:700;letter-spacing:0.08em;color:#0f5132;text-transform:uppercase;margin-bottom:4px;">22:00–06:30 FIELD TELEMETRY QA &bull; COSMOSEED INC.</div>
-        <strong style="font-family:'Space Grotesk',sans-serif;font-size:1.08rem;color:#0f172a;display:block;margin-bottom:4px;">Nocturnal Sensor Drift Cross-Calibration &amp; Multi-Year Field Memory Indexing</strong>
-        <span style="font-size:0.9rem;color:#334155;line-height:1.55;">Every night, Data Intelligence cleanses raw environmental and dissolved-oxygen probe noise from <strong class="notranslate">CosmoSeed Inc.</strong> partner farms, delivering cost-calculated 06:30 grower Copilot briefs.</span>
+
+      <div class="sc-info-bento">
+        <div class="sc-bento-cell">
+          <div class="sc-bento-num emerald">22:00–08:00</div>
+          <div class="sc-bento-label">Unattended Night Shift</div>
+          <div class="sc-bento-sub">Automated crawling, deduplication &amp; ETL normalization prior to morning work</div>
+        </div>
+        <div class="sc-bento-cell">
+          <div class="sc-bento-num">COGS &amp; SKUs</div>
+          <div class="sc-bento-label">Wholesale &amp; Retail Radar</div>
+          <div class="sc-bento-sub">Tracks 1688/Alibaba factory tiers &amp; Shopee/Tokopedia/Amazon category velocity</div>
+        </div>
+        <div class="sc-bento-cell">
+          <div class="sc-bento-num emerald">8-Hub RA</div>
+          <div class="sc-bento-label">Tariff &amp; Quarantine Watch</div>
+          <div class="sc-bento-sub">Monitors HS-code duty shifts, RCEP/CEPA rules &amp; APQA/BPOM/Kementan notices</div>
+        </div>
+        <div class="sc-bento-cell">
+          <div class="sc-bento-num">Drift QA</div>
+          <div class="sc-bento-label">Bio-Field Sensor Cleansing</div>
+          <div class="sc-bento-sub">Cross-calibrates low-cost farm/cold-chain probes overnight (<em>CosmoSeed Inc.</em>)</div>
+        </div>
       </div>
-      <a class="sc-btn-live-jump" href="https://cosmoseed.sistarcompany.com/technology.html" target="_blank" rel="noopener noreferrer">Inspect Field Data QA &#8599;</a>
-    </aside>
-    <!-- SC_COSMOSEED_DATA_PROOF_END -->
+    </section>
+
+    <!-- SECTION 01: STRATEGIC RATIONALE & CUSTOMS/TARIFF VERIFICATION -->
+    <section class="s10-sec">
+      <span class="s10-kicker">01 // WHY UNMANNED MARKET SENSING REPLACES MANUAL SPREADSHEETS</span>
+      <h2 class="s10-h2">Closing the Time Lag (<span class="notranslate">&Delta;t &gt; 0</span>) Between Global Market Shifts and B2B Execution</h2>
+
+      <div class="sc-editorial-split reverse">
+        <figure class="sc-photo-card">
+          <div class="sc-photo-frame">
+            <img src="./storage/st10-gen-04-tariff-compliance.jpg" alt="Customs Data Specialist Verifying Bound Harmonized System Tariff Volumes and Sample Pouches Against Structured Spreadsheet" loading="lazy" />
+          </div>
+          <figcaption class="sc-photo-figcap">
+            <strong>Structured Tariff &amp; Regulatory Grounding:</strong> Reconciling scraped customs schedules and sample specifications so downstream quotes reflect accurate landed duties.
+          </figcaption>
+        </figure>
+
+        <div>
+          <p>
+            Traditional trading houses rely on static spreadsheets, costly third-party industry reports, and slow manual price checks—creating a costly delay between an overseas price movement or regulatory change and actual procurement action.
+          </p>
+          <p>
+            We established <strong>Data Intelligence</strong> as the first pillar of <strong>Intelligence-Core</strong> so every commercial decision across <strong>Scarlet-AI</strong> and <strong>Qubit-Biz</strong> begins from structured, nightly refreshed market evidence. Unattended headless browser agents navigate multi-language B2B portals and customs bulletins, cleansing raw web noise into normalized tables ready for <strong>Exo-Brain &amp; RAG</strong> and <strong>Dynamic Pricing FCE</strong> before the business day begins.
+          </p>
+        </div>
+      </div>
+
+      <!-- INFOGRAPHIC 02 (notranslate): MANUAL RESEARCH VS DATA INTELLIGENCE COMPRESSION -->
+      <div class="sc-infographic notranslate" translate="no" aria-label="Manual Research versus Data Intelligence Comparison">
+        <div class="sc-info-header">
+          <div>
+            <div class="sc-info-eyebrow">INFOGRAPHIC 02 // SENSING LATENCY &amp; RESEARCH OVERHEAD COMPRESSION</div>
+            <h3 class="sc-info-title">Conventional Manual Market Research vs. *SC Unmanned Data Intelligence</h3>
+          </div>
+          <span style="font-family:'Space Grotesk',monospace;font-size:0.74rem;color:#64748b;">ILLUSTRATIVE WORKFLOW DELTA</span>
+        </div>
+
+        <div class="sc-info-compare">
+          <div class="sc-cmp-row">
+            <div class="sc-cmp-label">8-Country Price &amp; SKU Scan</div>
+            <div style="display:flex;flex-direction:column;gap:6px;">
+              <div class="sc-cmp-track"><div class="sc-cmp-fill muted" style="width:90%;">Manual Teams: Weeks of Fragmented Spreadsheets &amp; Outdated Agency Reports</div></div>
+              <div class="sc-cmp-track"><div class="sc-cmp-fill" style="width:28%;">Data Factory + Browser Works: Nightly Headless Extraction Ready by 08:00 AM</div></div>
+            </div>
+          </div>
+          <div class="sc-cmp-row">
+            <div class="sc-cmp-label">Tariff &amp; Licensing Alerts</div>
+            <div style="display:flex;flex-direction:column;gap:6px;">
+              <div class="sc-cmp-track"><div class="sc-cmp-fill muted" style="width:85%;">Manual Teams: Discovered Post-Shipment During Port Quarantine Holds</div></div>
+              <div class="sc-cmp-track"><div class="sc-cmp-fill" style="width:26%;">AI Centers Radar: Pre-Shipment HS-Code &amp; BPOM/Kementan Change Detection</div></div>
+            </div>
+          </div>
+          <div class="sc-cmp-row">
+            <div class="sc-cmp-label">Field IoT Sensor Reliability</div>
+            <div style="display:flex;flex-direction:column;gap:6px;">
+              <div class="sc-cmp-track"><div class="sc-cmp-fill muted" style="width:84%;">Legacy Smart Farm: Costly Proprietary Probes or Unfiltered Sensor Drift</div></div>
+              <div class="sc-cmp-track"><div class="sc-cmp-fill" style="width:30%;">Nocturnal Drift QA: Neighbor Cross-Calibration Upgrading Commodity Probes</div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="sc-photo-grid-3">
+        <figure class="sc-photo-card">
+          <div class="sc-photo-frame">
+            <img src="./storage/st10-real-04-night-container-terminal.jpg" alt="Maritime Container Terminal Operating Under Night Lights" loading="lazy" />
+          </div>
+          <figcaption class="sc-photo-figcap">
+            <strong>24-Hour Global Trade Pulse:</strong> Tracking vessel schedules, freight rates, and corridor congestion across time zones while local offices sleep.
+          </figcaption>
+        </figure>
+        <figure class="sc-photo-card">
+          <div class="sc-photo-frame">
+            <img src="./storage/st10-real-05-factory-raw-material-line.jpg" alt="Industrial Packaging and Raw-Material Production Line" loading="lazy" />
+          </div>
+          <figcaption class="sc-photo-figcap">
+            <strong>Upstream COGS Visibility:</strong> Monitoring raw-material, bottle/foil packaging, and OEM unit-cost tiers to protect B2B wholesale spreads.
+          </figcaption>
+        </figure>
+        <figure class="sc-photo-card">
+          <div class="sc-photo-frame">
+            <img src="./storage/st10-real-06-field-probe-calibration.jpg" alt="Water-Quality and Environmental Telemetry Probe Inspection" loading="lazy" />
+          </div>
+          <figcaption class="sc-photo-figcap">
+            <strong>Physical Telemetry QA:</strong> Cleansing nocturnal dissolved-oxygen, pH, and climate probe noise across <em>CosmoSeed Inc.</em> partner slots.
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- SECTION 02: TIER-3 SUB-MODULES & COSMOSEED BRIDGE -->
+    <section id="tier3-modules" class="s10-sec">
+      <span class="s10-kicker">02 // TIER-3 ARCHITECTURE &amp; SUB-ENGINES</span>
+      <h2 class="s10-h2">Three Integrated Sub-Modules Powering Data Intelligence</h2>
+      <p class="s10-lead">
+        Select any Tier-3 module below to inspect its dedicated harvesting, headless browser automation, or telemetry command specification:
+      </p>
+
+      <div class="s10-card-grid">
+        <a class="s10-nav-card" href="./01_data-factory/index.html">
+          <div>
+            <div style="font-family:'Space Grotesk',monospace;font-size:0.72rem;font-weight:700;color:#0f766e;">MODULE 01 • NOCTURNAL HARVESTING</div>
+            <h3 style="font-family:'Space Grotesk',sans-serif;font-size:1.1rem;font-weight:700;color:#0f172a;margin:6px 0 8px;">Overnight Data Factory (22:00–08:00)</h3>
+            <p style="font-size:0.87rem;color:#475569;line-height:1.6;margin:0 !important;">Extracts global wholesale COGS (1688/Alibaba), regional competitor SKU rankings (Shopee/Tokopedia), HS tariff shifts, and regulatory updates overnight.</p>
+          </div>
+          <span style="font-family:'Space Grotesk',sans-serif;font-size:0.83rem;font-weight:700;color:#0f172a;">Open Sub-Module Spec &rarr;</span>
+        </a>
+        <a class="s10-nav-card" href="./02_browser-works/index.html">
+          <div>
+            <div style="font-family:'Space Grotesk',monospace;font-size:0.72rem;font-weight:700;color:#0f766e;">MODULE 02 • HEADLESS RPA FLEET</div>
+            <h3 style="font-family:'Space Grotesk',sans-serif;font-size:1.1rem;font-weight:700;color:#0f172a;margin:6px 0 8px;">Browser Works (Headless Web Execution)</h3>
+            <p style="font-size:0.87rem;color:#475569;line-height:1.6;margin:0 !important;">Playwright and Apify headless browser fleets navigating dynamic multilingual portals, supplier verifications, and compliance lookups.</p>
+          </div>
+          <span style="font-family:'Space Grotesk',sans-serif;font-size:0.83rem;font-weight:700;color:#0f172a;">Open Sub-Module Spec &rarr;</span>
+        </a>
+        <a class="s10-nav-card" href="./03_ai-centers/index.html">
+          <div>
+            <div style="font-family:'Space Grotesk',monospace;font-size:0.72rem;font-weight:700;color:#0f766e;">MODULE 03 • TELEMETRY ORCHESTRATION</div>
+            <h3 style="font-family:'Space Grotesk',sans-serif;font-size:1.1rem;font-weight:700;color:#0f172a;margin:6px 0 8px;">AI Centers Data Command</h3>
+            <p style="font-size:0.87rem;color:#475569;line-height:1.6;margin:0 !important;">Orchestrates scraping cadences, filters outliers and sensor drift, and routes verified streams into Vector RAG and Qubit ERP.</p>
+          </div>
+          <span style="font-family:'Space Grotesk',sans-serif;font-size:0.83rem;font-weight:700;color:#0f172a;">Open Sub-Module Spec &rarr;</span>
+        </a>
+      </div>
+
+      <aside class="s10-bridge-callout">
+        <div style="flex:1 1 420px;">
+          <div style="font-family:'Space Grotesk',monospace;font-size:0.74rem;font-weight:700;color:#0f5132;">22:00–06:30 FIELD TELEMETRY QA &bull; COSMOSEED INC.</div>
+          <strong style="font-family:'Space Grotesk',sans-serif;font-size:1.08rem;color:#0f172a;display:block;margin:4px 0;">Nocturnal Sensor Drift Cross-Calibration &amp; Multi-Year Field Memory Indexing</strong>
+          <span style="font-size:0.9rem;color:#334155;line-height:1.58;">Every night, Data Intelligence cleanses raw environmental and dissolved-oxygen probe noise from <strong class="notranslate">CosmoSeed Inc.</strong> partner farms, preparing cost-weighed 06:30 grower Copilot action briefs.</span>
+        </div>
+        <a class="sc-btn-live-jump" href="https://cosmoseed.sistarcompany.com/technology.html" target="_blank" rel="noopener noreferrer">Inspect Field Data QA &#8599;</a>
+      </aside>
+    </section>
   </main>
-  <script src="../common_assets/nav_new.js"></script>
 </body>
 </html>
