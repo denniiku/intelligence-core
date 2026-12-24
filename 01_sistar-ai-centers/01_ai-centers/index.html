@@ -12,7 +12,7 @@
       var base = "/common_assets/";
       if (location.protocol === "file:") {
         var i = p.toLowerCase().indexOf("/sc_web/");
-        base = i !== -1 ? "file://" + p.substring(0, i + 8) + "common_assets/" : "./common_assets/";
+        base = i !== -1 ? "file://" + p.substring(0, i + 8) + "common_assets/" : "../../common_assets/";
       }
       document.write("<link rel=\"stylesheet\" href=\"" + base + "common_new.css?v=2.4\">");
       document.write("<script src=\"" + base + "nav_new.js?v=2.4\" defer><\/script><script src=\"" + base + "sc_translator.js?v=5.0\" defer><\/script>");
@@ -407,6 +407,7 @@
     }
   </style>
   <link rel="canonical" href="https://intelligence-core.sistarcompany.com/01_sistar-ai-centers/01_ai-centers/" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","name":"*SC AI Centers — Organization & Enterprise Operating Manual v2.0 | *SC (SISTAR Company)","headline":"*SC AI Centers — Organization & Enterprise Operating Manual v2.0 | *SC (SISTAR Company)","url":"https://intelligence-core.sistarcompany.com/01_sistar-ai-centers/01_ai-centers/","isPartOf":{"@type":"Organization","name":"*SC (SISTAR Company)","url":"https://sistarcompany.com/"}}</script>
 </head>
 <body class="sc-nav-open">
   <main class="sc-monograph">
