@@ -3,19 +3,13 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
-  <title>*sc - web builder (intelligence-core - web builder)</title>
-  <meta name="description" content="web builder inside the *sc (sistar company) ecosystem. Let AI work for AI." />
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "WebPage",
-    "name": "*sc - web builder",
-    "description": "web builder - intelligence-core - web builder",
-    "publisher": { "@type": "Organization", "name": "sistar company (*sc)", "alternateName": "signal star" }
-  }
-  </script>
-  <style>html,body{background:linear-gradient(to right,#f0acf7,#acf7f0,#f7f0ac);margin:0;padding:0;}body.sc-nav-open{padding-left:236px;}@media(max-width:768px){body.sc-nav-open,body.sc-nav-folded{padding-left:0!important;}}</style>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <title>Web Builder Engine — 6-Language Zero-Jolt Semantic Portal Compiler | *SC (intelligence-core)</title>
+  <meta name="description" content="Web Builder in *SC Intelligence-Core: static-first 6-language semantic HTML5/JSON-LD compiler generating high-speed, GEO-indexed enterprise and brand portals in 24 to 72 hours." />
+  <link rel="canonical" href="https://intelligence-core.sistarcompany.com/06_agent-creation-forge/02_web-builder/" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"Web Builder Engine — Zero-Runtime-Jolt 6-Language Semantic Web Compiler","url":"https://intelligence-core.sistarcompany.com/06_agent-creation-forge/02_web-builder/","publisher":{"@type":"Organization","name":"*SC (SISTAR Company)","url":"https://sistarcompany.com/"}}</script>
   <script>
     (function() {
       var p = location.pathname.replace(/\\/g, "/");
@@ -24,30 +18,85 @@
         var i = p.toLowerCase().indexOf("/sc_web/");
         base = i !== -1 ? "file://" + p.substring(0, i + 8) + "common_assets/" : "../../common_assets/";
       }
-      document.write("<link rel=\"stylesheet\" href=\"" + base + "common_new.css?v=2.3\">");
-      document.write("<script src=\"" + base + "nav_new.js?v=2.3\" defer><\/script><script src=\"" + base + "sc_translator.js\" defer><\/script>");
+      document.write('<link rel="stylesheet" href="' + base + 'common_new.css">');
+      document.write('<script src="' + base + 'nav_new.js" defer><\/script>');
     })();
   </script>
   <style>
-    .sc-doc { padding: clamp(48px, 6vh, 84px) clamp(28px, 6vw, 96px) 120px; width: 100%; max-width: min(1400px, 96%); }
-    .sc-eyebrow { font-family: "Space Grotesk", sans-serif; font-size: 0.9rem; font-weight: 500; color: #526D82; letter-spacing: 0.04em; margin: 0 0 8px 0; text-transform: lowercase; }
-    .sc-main-title { font-family: "Space Grotesk", sans-serif; font-size: clamp(2.4rem, 4.2vw, 3.4rem); font-weight: 700; color: #27374D; margin: 0 0 56px 0; letter-spacing: -0.03em; line-height: 1.05; text-transform: lowercase; }
-    .sc-section { margin-bottom: 48px; }
-    .sc-sec-title { font-family: "Space Grotesk", sans-serif; font-size: clamp(1.35rem, 2vw, 1.6rem); font-weight: 700; color: #27374D; margin: 0 0 14px 0; letter-spacing: -0.02em; line-height: 1.3; padding-left: 1.45em; text-indent: -1.45em; }
-    .sc-sec-body { font-family: "Inter", sans-serif; font-size: 1rem; line-height: 1.85; color: #27374D; margin: 0 0 16px 2.15rem; }
-    .sc-wb-link { display: inline-block; font-family: "Space Grotesk", sans-serif; font-size: 1.05rem; font-weight: 700; color: #27374D; text-decoration: none; border-bottom: 2px solid #27374D; padding-bottom: 4px; margin-top: 8px; }
-    .sc-wb-link:hover { opacity: 0.65; }
+    .pd-top { display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:12px; margin-bottom:18px; }
+    .pd-top .sc-route { margin-bottom:0 !important; }
+    .pd-badge { display:inline-flex; font-family:'Space Grotesk',sans-serif; font-size:0.75rem; font-weight:700; letter-spacing:0.09em; text-transform:uppercase; color:#0f766e; background:rgba(22,135,101,0.08); border:1px solid rgba(22,135,101,0.22); padding:6px 13px; border-radius:999px; margin-bottom:16px; }
+    .pd-h1 { font-family:'Space Grotesk',sans-serif; font-size:clamp(1.98rem,3.35vw,2.85rem); font-weight:700; color:#0f172a; line-height:1.17 !important; letter-spacing:-0.03em; margin:0 0 16px 0 !important; }
+    .pd-accent { color:#0f766e; }
+    .pd-lead { font-size:1.02rem; line-height:1.8 !important; color:#334155; max-width:82ch; margin:0 0 24px 0 !important; }
+    .pd-sec { margin-top:56px !important; padding-top:44px !important; border-top:1px solid #e2e8f0; }
+    .pd-h2 { font-family:'Space Grotesk',sans-serif; font-size:clamp(1.42rem,2.2vw,1.9rem); font-weight:700; color:#0f172a; margin:0 0 14px 0 !important; }
+    .pd-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(275px,1fr)); gap:18px; margin:22px 0; }
+    .pd-card { background:#ffffff; border:1px solid #cbd5e1; border-top:4px solid #168765; border-radius:14px; padding:22px 24px; box-shadow:0 6px 20px rgba(15,23,42,0.035); }
+    .pd-card:nth-child(even) { border-top-color:#0f172a; }
+    .pd-card h3 { font-family:'Space Grotesk',sans-serif; font-size:1.08rem; font-weight:700; color:#0f172a; margin:0 0 8px 0; }
+    .pd-card p { font-size:0.9rem; color:#475569; line-height:1.62; margin:0 !important; }
   </style>
-  <link rel="canonical" href="https://intelligence-core.sistarcompany.com/06_agent-creation-forge/02_web-builder/" />
 </head>
 <body class="sc-nav-open">
-  <main class="sc-doc">
-    <p class="sc-eyebrow">intelligence-core - web builder</p>
-    <h1 class="sc-main-title">web builder</h1>
-    <section class="sc-section">
-      <h2 class="sc-sec-title">Let AI Work for AI — Automated Dual Web Factory</h2>
-      <p class="sc-sec-body">Powered by the *sc qubit-algorithm and sc intelligence-core, this workspace converts project memos, Google Drive documents, Gamma API presentations, and benchmark reference URLs into clean, AI-indexable *sc webpages adhering strictly to master_prd.md and master_skill.md.</p>
-      <a class="sc-wb-link" href="https://script.google.com/macros/s/AKfycbyNNCTGCrsAA6qe0_q_XXI8KBbG2bXJJQzkX9XygzX-rsp3Fxw3YWtS9YEeHDIhGpyq/exec" target="_blank" rel="noopener">&rarr; launch web builder console (email login required)</a>
+  <main class="sc-monograph">
+    <div class="pd-top">
+      <p class="sc-route">intelligence-core - agent creation forge - web builder</p>
+      <a href="../index.html" style="font-family:'Space Grotesk',sans-serif;font-size:0.85rem;font-weight:700;color:#0f766e;text-decoration:none;">&larr; Parent Hub</a>
+    </div>
+    <header>
+      <div class="pd-badge notranslate" translate="no">INTELLIGENCE-CORE FORGE 02 • 6-LANGUAGE SEMANTIC PORTAL COMPILER</div>
+      <h1 class="pd-h1"><span class="notranslate">Web Builder Engine</span> &mdash; <span class="pd-accent">Compiling 6-Language GEO-Indexed Portals in 24–72 Hours.</span></h1>
+      <p class="pd-lead">Modern heavy SPA frameworks often suffer slow mobile loads in emerging markets, poor AI-crawler indexing, and jarring runtime translation flickers. <strong>*SC Web Builder</strong> compiles clean, zero-framework semantic HTML5 portals pre-wired with <strong>Schema.org JSON-LD</strong>, static 6-language translation dictionaries (<span class="notranslate">EN/KR/ID/VN/CN/JP</span>), and serverless RFQ/payment webhooks.</p>
+    </header>
+    <section class="sc-infographic notranslate" translate="no">
+      <div class="sc-info-header">
+        <div>
+          <div class="sc-info-eyebrow">COMPILER SPECS // GEO & MOBILE FIRST</div>
+          <h2 class="sc-info-title">Technical Foundations Powering 12 Core Domains & Spin-Off Portals</h2>
+        </div>
+        <span style="font-family:'Space Grotesk',monospace;font-size:0.74rem;color:#168765;font-weight:700;">STATIC DICT + JSON-LD GEO</span>
+      </div>
+      <div class="sc-info-bento">
+        <div class="sc-bento-cell">
+          <div class="sc-bento-num emerald">24–72 Hrs</div>
+          <div class="sc-bento-label">Master-Clone Velocity</div>
+          <div class="sc-bento-sub">Spins up complete multi-page B2B brand portals from battle-tested master shells</div>
+        </div>
+        <div class="sc-bento-cell">
+          <div class="sc-bento-num">0ms Jolt</div>
+          <div class="sc-bento-label">Static 6-Lang Swap</div>
+          <div class="sc-bento-sub">Pre-compiled dictionary lookup eliminates runtime machine-translation latency</div>
+        </div>
+        <div class="sc-bento-cell">
+          <div class="sc-bento-num emerald">100% GEO</div>
+          <div class="sc-bento-label">AI-Search Discoverable</div>
+          <div class="sc-bento-sub">Rich Organization, Product & TechArticle JSON-LD schemas for LLM citation</div>
+        </div>
+        <div class="sc-bento-cell">
+          <div class="sc-bento-num">Edge CDN</div>
+          <div class="sc-bento-label">Global Zero-Server Cost</div>
+          <div class="sc-bento-sub">Deploys across GitHub + Cloudflare Pages with instant global SSL caching</div>
+        </div>
+      </div>
+    </section>
+    <section class="pd-sec">
+      <h2 class="pd-h2">Proven Production Deployments Across the Signal Star Universe</h2>
+      <div class="pd-grid">
+        <article class="pd-card">
+          <h3>1. 12-Domain Master Blueprint Matrix</h3>
+          <p>Maintains unified navigation, typography, and cross-domain common_assets mirroring across all 12 public *SC domains.</p>
+        </article>
+        <article class="pd-card">
+          <h3>2. Standalone Brand & Corporate Portals</h3>
+          <p>Powers dedicated commercial portals including SISTAR MedIX (38 SKUs + web slide decks), sisPet (4 sub-brand catalogs), and CosmoSeed Inc.</p>
+        </article>
+        <article class="pd-card">
+          <h3>3. External Commercialization via Qubit-Biz</h3>
+          <p>Offered externally as Qubit Web Builder / Daily 1 VIP Factory for export SMEs seeking rapid multilingual market entry.</p>
+        </article>
+      </div>
+      
     </section>
   </main>
 </body>
