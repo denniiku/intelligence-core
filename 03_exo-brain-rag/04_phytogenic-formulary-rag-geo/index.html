@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <title>Phytogenic Formulary RAG & ChemicalSubstance GEO Engine | *SC Intelligence-Core</title>
+  <meta name="description" content="How *SC Intelligence-Core structures 199+ phytogenic raw materials, 144 molecular biology papers, bilingual phonetic-Latin taxonomy, and llms.txt / ChemicalSubstance JSON-LD for zero-hallucination B2B formulation and AI search citation." />
+  <link rel="canonical" href="https://intelligence-core.sistarcompany.com/03_exo-brain-rag/04_phytogenic-formulary-rag-geo/" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","name":"Phytogenic Formulary RAG & ChemicalSubstance GEO Engine | *SC Intelligence-Core","headline":"Phytogenic Formulary RAG & ChemicalSubstance GEO Engine | *SC Intelligence-Core","description":"How *SC Intelligence-Core structures 199+ phytogenic raw materials, 144 molecular biology papers, bilingual phonetic-Latin taxonomy, and llms.txt / ChemicalSubstance JSON-LD for zero-hallucination B2B formulation and AI search citation.","url":"https://intelligence-core.sistarcompany.com/03_exo-brain-rag/04_phytogenic-formulary-rag-geo/","isPartOf":{"@type":"Organization","name":"*SC (SISTAR Company)","url":"https://sistarcompany.com/"},"about":{"@type":"Organization","name":"SISTAR BioHerbs","url":"https://bioherbs.sistarcompany.com/"}}</script>
+  <script>
+    (function() {
+      var p = location.pathname.replace(/\\/g, "/");
+      var base = "/common_assets/";
+      if (location.protocol === "file:") {
+        var i = p.toLowerCase().indexOf("/sc_web/");
+        base = i !== -1 ? "file://" + p.substring(0, i + 8) + "common_assets/" : "../../common_assets/";
+      }
+      document.write('<link rel="stylesheet" href="' + base + 'common_new.css">');
+      document.write('<script src="' + base + 'nav_new.js" defer><\/script>');
+    })();
+  </script>
+  <style>
+    .bh-top-bar { display:flex; align-items:flex-start; justify-content:space-between; flex-wrap:wrap; gap:12px; margin-bottom:18px; }
+    .bh-top-bar .sc-route { margin-bottom:0 !important; }
+    .bh-eyebrow { display:inline-flex; align-items:center; gap:8px; font-family:'Space Grotesk',sans-serif; font-size:0.75rem; font-weight:700; letter-spacing:0.09em; text-transform:uppercase; color:#0f766e; background:rgba(22,135,101,0.09); border:1px solid rgba(22,135,101,0.24); padding:6px 14px; border-radius:999px; margin-bottom:16px; }
+    .bh-h1 { font-family:'Space Grotesk',sans-serif; font-size:clamp(2rem,3.4vw,2.85rem); font-weight:700; color:#0f172a; line-height:1.16 !important; letter-spacing:-0.03em; margin:0 0 16px 0 !important; }
+    .bh-accent { color:#0f766e; }
+    .bh-lead { font-size:1.03rem; line-height:1.8 !important; color:#334155; max-width:84ch; margin:0 0 22px 0 !important; }
+    .bh-deeplinks { display:flex; flex-wrap:wrap; gap:8px; margin:0 0 28px 0; }
+    .bh-chip { display:inline-flex; align-items:center; gap:5px; font-family:'Space Grotesk',sans-serif; font-size:0.8rem; font-weight:600; color:#0f172a !important; background:#ffffff; border:1px solid #cbd5e1; border-radius:999px; padding:6px 13px; text-decoration:none !important; transition:all 0.16s ease; }
+    .bh-chip:hover { border-color:#168765; color:#0f766e !important; background:#f0fdf4; transform:translateY(-1px); }
+    .bh-sec { margin-top:54px !important; padding-top:44px !important; border-top:1px solid #e2e8f0; }
+    .bh-kicker { display:block; font-family:'Space Grotesk',monospace; font-size:0.75rem; font-weight:700; letter-spacing:0.09em; text-transform:uppercase; color:#168765; margin-bottom:8px; }
+    .bh-h2 { font-family:'Space Grotesk',sans-serif; font-size:clamp(1.42rem,2.25vw,1.92rem); font-weight:700; color:#0f172a; margin:0 0 14px 0 !important; letter-spacing:-0.02em; }
+    .bh-grid-2 { display:grid; grid-template-columns:repeat(2,1fr); gap:20px; margin:22px 0; }
+    .bh-grid-3 { display:grid; grid-template-columns:repeat(3,1fr); gap:18px; margin:22px 0; }
+    @media (max-width:900px) { .bh-grid-2, .bh-grid-3 { grid-template-columns:1fr; } }
+    .bh-card { background:#ffffff; border:1px solid #cbd5e1; border-top:4px solid #168765; border-radius:14px; padding:22px 24px; box-shadow:0 6px 20px rgba(15,23,42,0.035); }
+    .bh-card.navy { border-top-color:#0f172a; }
+    .bh-card-tag { font-family:'Space Grotesk',monospace; font-size:0.72rem; font-weight:700; letter-spacing:0.08em; text-transform:uppercase; color:#0f766e; margin-bottom:6px; }
+    .bh-card h3 { font-family:'Space Grotesk',sans-serif; font-size:1.1rem; font-weight:700; color:#0f172a; margin:0 0 8px 0; }
+    .bh-card p { font-size:0.92rem; color:#475569; line-height:1.68; margin:0 !important; }
+  </style>
+</head>
+<body class="sc-nav-open">
+  <main class="sc-monograph">
+    <div class="bh-top-bar">
+      <p class="sc-route">intelligence-core - exo brain rag - phytogenic formulary rag geo</p>
+      <div class="sc-action-btns">
+        <!-- SC_LIVE_JUMP_BTN_START --><a class="sc-btn-live-jump" href="https://bioherbs.sistarcompany.com/rnd/" target="_blank" rel="noopener noreferrer">Live R&D & GEO Portal: bioherbs.sistarcompany.com &#8599;</a><!-- SC_LIVE_JUMP_BTN_END -->
+      </div>
+    </div>
+
+    <header>
+      <div class="bh-eyebrow notranslate" translate="no">INTELLIGENCE-CORE COGNITIVE ENGINE 04 • BOTANICAL FORMULARY RAG & AI GEO</div>
+      <h1 class="bh-h1">Phytogenic Formulary <span class="notranslate">RAG</span> &amp; <span class="bh-accent">AI Search (<span class="notranslate">GEO</span>) Architecture.</span></h1>
+      <p class="bh-lead">Powering <a href="https://bioherbs.sistarcompany.com/" target="_blank" rel="noopener" class="sc-pt-link notranslate">SISTAR BioHerbs</a> behind the scenes, this cognitive module unifies <strong>199+ standardized botanical raw material schemas</strong>, <strong>144 peer-reviewed nutrigenomics and clinical abstracts</strong>, and statutory feed/cosmetic compliance rules into a citation-grounded formulation RAG and machine-readable <strong>Generative Engine Optimization (<span class="notranslate">GEO</span>)</strong> index.</p>
+    </header>
+
+    <!-- SC_LIVE_JUMP_BANNER_START -->
+    <aside class="sc-live-jump-banner" aria-label="Official SISTAR BioHerbs Portal">
+      <div class="sc-ljb-copy">
+        <span class="sc-ljb-badge">LIVE PRODUCTION DEPLOYMENT • BIOHERBS R&D & LIBRARY</span>
+        <p class="sc-ljb-text">Inspect the live bilingual raw-material search engine, dynamic ChemicalSubstance JSON-LD schemas, and 144-paper scientific archive on bioherbs.sistarcompany.com.</p>
+      </div>
+      <a class="sc-ljb-cta" href="https://bioherbs.sistarcompany.com/library/" target="_blank" rel="noopener noreferrer">Open BioHerbs R&D & Library &#8599;</a>
+    </aside>
+    <!-- SC_LIVE_JUMP_BANNER_END -->
+
+    <div class="bh-grid-3">
+      <article class="bh-card">
+        <div class="bh-card-tag">01 &bull; TAXONOMY DISAMBIGUATION</div>
+        <h3>Bilingual Phonetic-Latin Entity Graph</h3>
+        <p>Maps Korean phonetic nomenclature, English common names, Latin binomials (e.g., <em>Andrographis paniculata</em>), plant parts, and standardized marker assays 1:1 to eliminate translation drift in B2B R&amp;D queries.</p>
+      </article>
+      <article class="bh-card navy">
+        <div class="bh-card-tag">02 &bull; ZERO-LEAK FORMULARY RAG</div>
+        <h3>Public Specs vs. Gated Dossier Firewall</h3>
+        <p>Separates public inclusion guides and academic abstracts from gated proprietary Composition Certificates, Stability Studies, and batch COAs—preventing sensitive IP leakage while enabling instant technical triage.</p>
+      </article>
+      <article class="bh-card">
+        <div class="bh-card-tag">03 &bull; AI GEO INFRASTRUCTURE</div>
+        <h3>ChemicalSubstance JSON-LD &amp; llms.txt</h3>
+        <p>Automatically compiles 207+ deep-linked monograph URLs into <code>sitemap.xml</code>, dynamic <code>ChemicalSubstance</code> / <code>DataCatalog</code> JSON-LD, and <code>llms-full.txt</code> so global AI agents cite SISTAR BioHerbs accurately.</p>
+      </article>
+    </div>
+    <div class="sc-photo-grid-3">
+      <figure class="sc-photo-card">
+        <div class="sc-photo-frame wide"><img src="./storage/ic-bh-01-chromatography-qc.jpg" alt="HPTLC Chromatographic Fingerprint Digitization" loading="lazy" /></div>
+        <figcaption class="sc-photo-figcap"><strong>Analytical Data Structuring:</strong> Digitizing HPTLC/HPLC marker bands and thermal stability thresholds.</figcaption>
+      </figure>
+      <figure class="sc-photo-card">
+        <div class="sc-photo-frame wide"><img src="./storage/ic-bh-02-scientific-archive.jpg" alt="144 Peer-Reviewed Nutrigenomics and Veterinary Abstracts Corpus" loading="lazy" /></div>
+        <figcaption class="sc-photo-figcap"><strong>Evidence-Grounded RAG Corpus:</strong> 144+ molecular biology, metagenomics &amp; livestock trial records.</figcaption>
+      </figure>
+      <figure class="sc-photo-card">
+        <div class="sc-photo-frame wide"><img src="./storage/ic-bh-03-botanical-taxonomy.jpg" alt="Multi-Origin Botanical Specimen and Active Marker Taxonomy" loading="lazy" /></div>
+        <figcaption class="sc-photo-figcap"><strong>207-URL Machine-Readable GEO Index:</strong> Automated CLI sync across JSON DB, sitemap &amp; <code>llms.txt</code>.</figcaption>
+      </figure>
+    </div>
+  </main>
+</body>
+</html>
